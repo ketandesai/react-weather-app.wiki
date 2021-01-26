@@ -1,1 +1,50 @@
-Welcome to the react-weather-app wiki!
+API
+OpenWeather
+
+OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
+
+MapBox
+
+MapBox API provides information about:
+
+Cities (by name, using auto-complete or by geographic coordinates)
+Reverse Geocoding (using provided latitude and longitude)
+IP API
+
+Extreme IP Lookup
+https://extreme-ip-lookup.com/
+Extreme IP Lookup provides reliable IP Geolocation data.
+
+3rd-party Libraries
+Moment Timezone
+
+Displaying dynamic weather backgrounds and icons specific to the location timezone can be tricky. However, using this lightweight library will simplify the work.
+
+Nuka Carousel
+
+Pure React Carousel Component used for TimeFrame component (display hourly weather forecast)
+
+React Icons
+
+SVG react icons of popular icon packs. Importing the necessary icons from different font libraries can be achieved using this library.
+
+React Toggle
+
+Elegant, accessible toggle component for React. Also a glorified checkbox. This library was used to simplify the development process and customize styling to make theme toggle standout in the UI.
+
+Icons
+
+Styling
+Styled Components?
+
+TailwindCSS
+
+Tailwind CSS is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override.
+
+Node SASS
+
+Node.js bindings to libsass. With this library, it is possible to directly import and use SCSS files in JS.
+
+SCSS Boilerplate
+
+Get the boilerplate structure of folders to start writing awesome styling syntax in SCSS.

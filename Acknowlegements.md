@@ -18,7 +18,8 @@
 ### 3rd-party Libraries
 * Moment Timezone
 
-Displaying dynamic weather backgrounds and icons specific to the location timezone can be tricky. However, using this lightweight library will simplify the work.
+  Displaying dynamic weather backgrounds and icons specific to the location timezone can be tricky. However, using this lightweight library 
+  will simplify the work.
 
 * Nuka Carousel
 

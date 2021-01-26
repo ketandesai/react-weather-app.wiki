@@ -1,5 +1,5 @@
 ### API
-* *[OpenWeather](https://openweathermap.org/)*
+* **[OpenWeather](https://openweathermap.org/)**
 
   OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
 

@@ -3,17 +3,15 @@
 
   OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
 
-* MapBox
+* [MapBox](https://mapbox.com)
 
-* MapBox API provides information about:
+  MapBox API provides information about:  
+  * Cities (by name, using auto-complete or by geographic coordinates) 
+  * Reverse Geocoding (using provided latitude and longitude) IP API
 
-* Cities (by name, using auto-complete or by geographic coordinates)
-* Reverse Geocoding (using provided latitude and longitude)
-* IP API
-
-* Extreme IP Lookup
-* https://extreme-ip-lookup.com/
-* Extreme IP Lookup provides reliable IP Geolocation data.
+* [Extreme IP Lookup](https://extreme-ip-lookup.com/)
+  
+  Extreme IP Lookup provides reliable IP Geolocation data.
 
 ### 3rd-party Libraries
 Moment Timezone

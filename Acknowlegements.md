@@ -3,13 +3,13 @@
 
   OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
 
-* *[MapBox](https://mapbox.com)*
+* **[MapBox](https://mapbox.com)**
 
   MapBox API provides information about:  
   * Cities (by name, using auto-complete or by geographic coordinates) 
   * Reverse Geocoding (using provided latitude and longitude) IP API
 
-* *[Extreme IP Lookup](https://extreme-ip-lookup.com/)*
+* **[Extreme IP Lookup](https://extreme-ip-lookup.com/)**
   
   Extreme IP Lookup provides reliable IP Geolocation data.
 
@@ -26,14 +26,19 @@ Pure React Carousel Component used for TimeFrame component (display hourly weath
 
 SVG react icons of popular icon packs. Importing the necessary icons from different font libraries can be achieved using this library.
 
-* React Toggle
+* **[React Toggle](http://aaronshaf.github.io/react-toggle/)**
 
 Elegant, accessible toggle component for React. Also a glorified checkbox. This library was used to simplify the development process and customize styling to make theme toggle standout in the UI.
 
 ### Icons
 
 ### Styling
-* Styled Components?
+* **[Styled Components](https://styled-components.com/)**
+
+  Utilizing tagged template literals (a recent addition to JavaScript) and the power of CSS, styled-components allows you to write actual 
+  CSS code to style your components. It also removes the mapping between components and styles – using components as a low-level styling 
+  construct could not be easier!
+  
 
 * TailwindCSS
 

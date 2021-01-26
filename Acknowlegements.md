@@ -11,7 +11,9 @@
 
 * **[Extreme IP Lookup](https://extreme-ip-lookup.com/)**
   
-  Extreme IP Lookup provides reliable IP Geolocation data.
+  Very simple. Get all geolocation information about an IP address in JSON, JSONP and CSV format through our API.  Free usage with max 20 
+  requests per minute for backend requests. For use on a website the limit is 10,000 requests per month. Free usage includes HTTP and secure 
+  HTTPS requests!
 
 ### 3rd-party Libraries
 * Moment Timezone

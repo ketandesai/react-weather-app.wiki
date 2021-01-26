@@ -22,15 +22,16 @@ Displaying dynamic weather backgrounds and icons specific to the location timezo
 
 * Nuka Carousel
 
-Pure React Carousel Component used for TimeFrame component (display hourly weather forecast)
+  Pure React Carousel Component used for TimeFrame component (display hourly weather forecast)
 
 * React Icons
 
-SVG react icons of popular icon packs. Importing the necessary icons from different font libraries can be achieved using this library.
+  SVG react icons of popular icon packs. Importing the necessary icons from different font libraries can be achieved using this library.
 
 * **[React Toggle](http://aaronshaf.github.io/react-toggle/)**
 
-Elegant, accessible toggle component for React. Also a glorified checkbox. This library was used to simplify the development process and customize styling to make theme toggle standout in the UI.
+  Elegant, accessible toggle component for React. Also a glorified checkbox. This library was used to simplify the development process and 
+  customize styling to make theme toggle standout in the UI.
 
 ### Icons
 
@@ -44,7 +45,8 @@ Elegant, accessible toggle component for React. Also a glorified checkbox. This 
 
 * TailwindCSS
 
-  Tailwind CSS is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override.
+  Tailwind CSS is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs 
+  without any annoying opinionated styles you have to fight to override.
 
 Node SASS
 

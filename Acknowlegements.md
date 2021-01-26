@@ -1,21 +1,20 @@
-API
-OpenWeather
+### API
+* [OpenWeather](https://openweathermap.org/)
+  OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
 
-OpenWeather API provides current, timely (24hrs), hourly (168hrs), and 7-day forecast.
+* MapBox
 
-MapBox
+* MapBox API provides information about:
 
-MapBox API provides information about:
+* Cities (by name, using auto-complete or by geographic coordinates)
+* Reverse Geocoding (using provided latitude and longitude)
+* IP API
 
-Cities (by name, using auto-complete or by geographic coordinates)
-Reverse Geocoding (using provided latitude and longitude)
-IP API
+* Extreme IP Lookup
+* https://extreme-ip-lookup.com/
+* Extreme IP Lookup provides reliable IP Geolocation data.
 
-Extreme IP Lookup
-https://extreme-ip-lookup.com/
-Extreme IP Lookup provides reliable IP Geolocation data.
-
-3rd-party Libraries
+### 3rd-party Libraries
 Moment Timezone
 
 Displaying dynamic weather backgrounds and icons specific to the location timezone can be tricky. However, using this lightweight library will simplify the work.
@@ -32,9 +31,9 @@ React Toggle
 
 Elegant, accessible toggle component for React. Also a glorified checkbox. This library was used to simplify the development process and customize styling to make theme toggle standout in the UI.
 
-Icons
+### Icons
 
-Styling
+### Styling
 Styled Components?
 
 TailwindCSS
